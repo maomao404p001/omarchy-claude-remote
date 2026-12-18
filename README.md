@@ -21,7 +21,7 @@
 ## 安裝
 
 ```bash
-git clone https://github.com/<你的帳號>/omarchy-claude-remote.git
+git clone https://github.com/maomao404p001/omarchy-claude-remote.git
 cd omarchy-claude-remote
 ./install.sh ~/我的專案 我的電腦
 ```
