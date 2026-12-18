@@ -1,0 +1,17 @@
+[Unit]
+Description=Claude Code Remote Control (@NAME@)
+Documentation=https://code.claude.com/docs/en/remote-control
+# 開機時網路可能還沒好，所以一直重試。
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=@WORKDIR@
+# 跟桌面一樣的 PATH，Omarchy 的帳號切換器和 claude 本體才找得到。
+Environment=PATH=@PATH@
+ExecStart=@CLAUDE@ remote-control --name @NAME@
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target
